@@ -1,4 +1,4 @@
-# Smart Garden 🌿
+# Smart Garden
 
 A small camera car drives around the garden and takes photos of the plants. AI on a laptop checks each photo and tells the owner which plants are sick, thirsty or need trimming, and where there is litter.
 
@@ -12,10 +12,10 @@ Looking after a garden takes time and experience. You have to check every plant 
 
 ## What it detects
 
-- **Sick plants** 🦠
-- **Thirsty plants** from wilting 💧
-- **Plants that need trimming** ✂️
-- **Litter** in the garden 🗑️
+- **Sick plants**
+- **Thirsty plants** from wilting
+- **Plants that need trimming**
+- **Litter** in the garden
 
 The car only detects and reports. It doesn't water, trim or clean.
 
