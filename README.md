@@ -2,9 +2,9 @@
 
 A small camera car drives around the garden and takes photos of the plants. AI on a laptop checks each photo and tells the owner which plants are sick, thirsty or need trimming, and where there is litter.
 
-[Read the project plan](https://smart-garden.mobserver.dev)
+[Open the live site](https://gardenscout.mobserver.dev)
 
-![Smart Garden project plan](preview.png)
+![Smart Garden home page, shown under its site name Garden Scout](preview.png)
 
 ## The problem
 
